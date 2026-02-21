@@ -1,0 +1,23 @@
+
+; <<>> DiG 9.10.6 <<>> +dnssec com DNSKEY @a.gtld-servers.net
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 24366
+;; flags: qr aa rd; QUERY: 1, ANSWER: 3, AUTHORITY: 0, ADDITIONAL: 1
+;; WARNING: recursion requested but not available
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 4096
+;; QUESTION SECTION:
+;com.				IN	DNSKEY
+
+;; ANSWER SECTION:
+com.			86400	IN	DNSKEY	257 3 13 tx8EZRAd2+K/DJRV0S+hbBzaRPS/G6JVNBitHzqpsGlz8huE61Ms9ANe 6NSDLKJtiTBqfTJWDAywEp1FCsEINQ==
+com.			86400	IN	DNSKEY	256 3 13 i529KPLz+9AkrHsuDUvozFxk/jAcCaku7WNyRKVlEubhh2x9Vimdi//A NLbNk/JW1uZ53RNASSNvopgemNL9kw==
+com.			86400	IN	RRSIG	DNSKEY 13 1 86400 20260303150235 20260216145735 19718 com. ddI79MdQ9fl6KsjaDLO+kDUgVnYQhxT7TRi5y3s/pchGQgEmEWmdCFhH 87Hs0hrSexiBdy6qD0HFe0OVY7HwFQ==
+
+;; Query time: 20 msec
+;; SERVER: 2001:503:a83e::2:30:53(2001:503:a83e::2:30)
+;; WHEN: Wed Feb 18 15:37:46 EST 2026
+;; MSG SIZE  rcvd: 291
+

@@ -1,0 +1,32 @@
+
+; <<>> DiG 9.10.6 <<>> +dnssec verisigninc.com A @av1.nstld.com
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 32931
+;; flags: qr aa rd; QUERY: 1, ANSWER: 4, AUTHORITY: 6, ADDITIONAL: 1
+;; WARNING: recursion requested but not available
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 4096
+;; QUESTION SECTION:
+;verisigninc.com.		IN	A
+
+;; ANSWER SECTION:
+verisigninc.com.	60	IN	A	209.131.162.145
+verisigninc.com.	60	IN	A	72.13.63.40
+verisigninc.com.	60	IN	RRSIG	A 8 2 60 20260319232008 20260217232008 36270 verisigninc.com. PxymvjHGYIVuxoiiXB5XHF37LqjmhhFFOF/uWGCHXCoM93USYK4kqjco D3XiC+/sdyDylfIMmrnlWf5mdy+cT8UbUxKoNq09Xq309hTunMO8dSN1 j1+ednohORPGx/Ibu8jdhMCwusndHgIwWo03EPv5mZibHt6/G5dNhN5o ecc=
+verisigninc.com.	60	IN	RRSIG	A 8 2 60 20260319232008 20260217232008 41193 verisigninc.com. Y1Ny465NnxMcigQhwy3ZUvfdWzz3dfuRAO2iEfFewdv/kC4bNqJSmaxQ XgB6a6+6BKtBTULE36a9W7OBHa1i91WwEq037LRycavAUbs1IGWVVtZq qNQf9RKrZI7M3gIW3C8rbO9ZzfEis/ers2R7hMT2gD1Zl7rviBXsxgOH q2Q=
+
+;; AUTHORITY SECTION:
+verisigninc.com.	86400	IN	NS	av2.nstld.com.
+verisigninc.com.	86400	IN	NS	av4.nstld.com.
+verisigninc.com.	86400	IN	NS	av1.nstld.com.
+verisigninc.com.	86400	IN	NS	av3.nstld.com.
+verisigninc.com.	86400	IN	RRSIG	NS 8 2 86400 20260319232008 20260217232008 41193 verisigninc.com. Lt3wm5gTHgjBk3vVMvUgliyE/wuJeDIHBgeVSSKYsK29H5cDxwByMb5v vwds+nRmzvE5xyff78FUoU1FdZ7670StEp6FX5KMqH+fk1+uvAQlFmnQ wel6uhA9zwdz3lEatZQt6pQeVn4ctKuXOdewOdyiVBFOZY4t7KYC8ig8 3/0=
+verisigninc.com.	86400	IN	RRSIG	NS 8 2 86400 20260319232008 20260217232008 36270 verisigninc.com. RLqjmy9HaIFWBO6sCdeOY1h6EmwOGYflLKhNT+QCo6RIRny1Nozte5Rx 3qrMnHSl79kqVh2FtBvMpQSj+SpQQ17qA41txIQlUMWVTefm1JIoMsaO fgGxSZIB5eE9Z9t1blzwVZlr6bvpNq3yN/7cugmpaZyUpk9e84PZecTq 2Yg=
+
+;; Query time: 24 msec
+;; SERVER: 2001:500:124::30:53(2001:500:124::30)
+;; WHEN: Wed Feb 18 15:37:46 EST 2026
+;; MSG SIZE  rcvd: 854
+

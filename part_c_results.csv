@@ -1,0 +1,6 @@
+domain,exp1_mydig_avg_ms,exp2_system_avg_ms,exp3_google_avg_ms,exp1_failures,exp2_failures,exp3_failures,exp1_msg_size_avg,exp2_msg_size_avg,exp3_msg_size_avg
+google.com,,,,10,10,10,,,
+youtube.com,,,,10,10,10,,,
+facebook.com,,,,10,10,10,,,
+instagram.com,,,,10,10,10,,,
+wikipedia.org,,,,10,10,10,,,

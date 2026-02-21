@@ -1,0 +1,9 @@
+QUESTION SECTION: verisigninc.com. IN A
+
+ANSWER SECTION:
+verisigninc.com. IN A 209.131.162.145
+verisigninc.com. IN A 72.13.63.40
+
+Query time: 465 msec
+WHEN: Wed Feb 18 15:36:48 2026
+MSG SIZE rcvd: 854

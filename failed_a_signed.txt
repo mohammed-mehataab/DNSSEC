@@ -1,0 +1,23 @@
+
+; <<>> DiG 9.10.6 <<>> +dnssec www.dnssec-failed.org A @dns104.comcast.net
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 43593
+;; flags: qr aa rd; QUERY: 1, ANSWER: 3, AUTHORITY: 0, ADDITIONAL: 1
+;; WARNING: recursion requested but not available
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 4096
+;; QUESTION SECTION:
+;www.dnssec-failed.org.		IN	A
+
+;; ANSWER SECTION:
+www.dnssec-failed.org.	7200	IN	A	68.87.109.242
+www.dnssec-failed.org.	7200	IN	A	69.252.193.191
+www.dnssec-failed.org.	7200	IN	RRSIG	A 5 3 7200 20260307145115 20260218144615 44973 dnssec-failed.org. KCVehpXC9iWukIrS/xdLF0ETPk20NPLFZZjk8jaCqSgRD9FvhGGmFQzK PAUeNODx/aL/GIHRfwS7Bs06QeA0p5k66vGWR3TVriRTGU0JZfyCcjus +bJlVhoQJ8gZ30h/c6JDfIo6cvPJcXWqX9hYdIYDaVFZ1ZAVaJwJ1Poa itE=
+
+;; Query time: 33 msec
+;; SERVER: 2001:558:100a:5:68:87:68:244:53(2001:558:100a:5:68:87:68:244)
+;; WHEN: Wed Feb 18 15:38:09 EST 2026
+;; MSG SIZE  rcvd: 259
+

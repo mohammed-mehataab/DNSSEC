@@ -1,0 +1,9 @@
+QUESTION SECTION: example.com. IN A
+
+ANSWER SECTION:
+example.com. IN A 104.18.27.120
+example.com. IN A 104.18.26.120
+
+Query time: 398 msec
+WHEN: Wed Feb 18 15:36:49 2026
+MSG SIZE rcvd: 179

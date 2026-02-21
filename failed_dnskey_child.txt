@@ -1,0 +1,24 @@
+
+; <<>> DiG 9.10.6 <<>> +dnssec dnssec-failed.org DNSKEY @dns104.comcast.net
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 26565
+;; flags: qr aa rd; QUERY: 1, ANSWER: 4, AUTHORITY: 0, ADDITIONAL: 1
+;; WARNING: recursion requested but not available
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 4096
+;; QUESTION SECTION:
+;dnssec-failed.org.		IN	DNSKEY
+
+;; ANSWER SECTION:
+dnssec-failed.org.	3600	IN	DNSKEY	257 3 5 AwEAAb/f/pB/FLWoYp3j+HtldGkbUMT6caAw2rej0DZkgXVFOKn4PWi3 BYjCozjEqxeramt+9b1SMuOSJ8vGKWr0YKrfyfJigsVxpsMgJ7QWcxeM ACjC/oM8BPjDFBby/CgQQE63nPVX2SfDWCRhEhTOnsPZpKJvq66IHF/w +3u0IpyeplQWvO+HJ9OQPOQrstM7d/IPa7yKEtqS2nhBT0GWX2/GYhT6 oE7F4vc2VF9f6MjpB/pWPzkcx636YaxG9P0QRBvzdD/Wztcbz1Scgxw5 sUlIkQAzWV1mJfvXF+7NqzGcc94/kMt1VUzN2kYASRyn1ALiFPfNLz4V MUvSw5fpNS0=
+dnssec-failed.org.	3600	IN	DNSKEY	256 3 5 AwEAAewq/QcrsNX3C/nAAWyNY74f/q9Rb2dGLc3LOIkQBATwzIcDTDHN RjtRDxjquImNpoDKybI2hZ2e8mNKvCK/F/QXV5LafLwSzscqwvzJxEGZ UA+JuiGu6kq/8OjE6EEAdYlk4ztN6OWfwuqj4ZolBjKPXCPodYvhj8gl 7kqpopqr
+dnssec-failed.org.	3600	IN	RRSIG	DNSKEY 5 2 3600 20260604145115 20260204105115 29521 dnssec-failed.org. K8kUGArC0NKxQV5GqQXZjxkO7rYB+wAo/Z6pD3JGQtNZitTYSzSiflkg cKTL/4ky+T6zBAGrddcJZazxLayb6wDY+LZ4HMcsCfpTulByg/ws2Wdd KcH+HuGiHfws1ysGAor9UA6+0oTsEz6JkpsNiX6PJl+oMdIHPQP2u19h ClvTLYi/fuB1PKQ5OKrTZa/bfyh6qDjgvc5XmOErAe9z+yS8VN9o8rXA 4Vb8YIjC84w3CiLKiZcSqWO9etqCtmVjef/lwOJxu0FVxu/VorpDxO3J EkS6hray5kuCobkCNt0tyFxQRCII1hH4PBXIYNwfQ0NQp9/laQeYSfPw Cxt3Cw==
+dnssec-failed.org.	3600	IN	RRSIG	DNSKEY 5 2 3600 20260307145115 20260218144615 44973 dnssec-failed.org. zbn7bQnYMxOMBQqHjA9Pz0L5YXW0OIKRqZpgGTAKITcFU+2zac6IoZYi iL4c/095+3IrYFTt9/hYDBNsv2gZGpC3YmcYztMDcBmLG4UqTZK1bEFy AgkhYD+B1jabxVXPxxT+KysdtPrsqcDIMATkqy8DzRgeBPJJCpQJS6ia 15U=
+
+;; Query time: 33 msec
+;; SERVER: 2001:558:100a:5:68:87:68:244:53(2001:558:100a:5:68:87:68:244)
+;; WHEN: Wed Feb 18 15:38:09 EST 2026
+;; MSG SIZE  rcvd: 952
+

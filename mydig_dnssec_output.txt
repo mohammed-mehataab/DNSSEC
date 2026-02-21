@@ -1,0 +1,51 @@
+INPUT: python3 mydig_dnssec.py foo.example.com
+QUESTION SECTION: foo.example.com. IN A
+
+ANSWER SECTION:
+ERROR: Domain does not exist
+
+Query time: 377 msec
+WHEN: Wed Feb 18 20:24:29 2026
+MSG SIZE rcvd: 370
+
+INPUT: python3 mydig_dnssec.py dnssec-failed.org
+QUESTION SECTION: dnssec-failed.org. IN A
+
+ANSWER SECTION:
+DNSSec verification failed
+
+Query time: 436 msec
+WHEN: Wed Feb 18 20:24:29 2026
+MSG SIZE rcvd: 409
+
+INPUT: python3 mydig_dnssec.py google.co.jp
+QUESTION SECTION: google.co.jp. IN A
+
+ANSWER SECTION:
+DNSSEC not supported
+
+Query time: 588 msec
+WHEN: Wed Feb 18 20:24:30 2026
+MSG SIZE rcvd: 605
+
+INPUT: python3 mydig_dnssec.py google.com
+QUESTION SECTION: google.com. IN A
+
+ANSWER SECTION:
+DNSSEC not supported
+
+Query time: 298 msec
+WHEN: Wed Feb 18 20:24:30 2026
+MSG SIZE rcvd: 644
+
+INPUT: python3 mydig_dnssec.py verisign.com
+QUESTION SECTION: verisign.com. IN A
+
+ANSWER SECTION:
+verisign.com. IN A 72.13.63.40
+verisign.com. IN A 209.131.162.145
+
+Query time: 368 msec
+WHEN: Wed Feb 18 20:24:31 2026
+MSG SIZE rcvd: 839
+

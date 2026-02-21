@@ -1,0 +1,24 @@
+
+; <<>> DiG 9.10.6 <<>> +dnssec org DNSKEY @c0.org.afilias-nst.info
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 1721
+;; flags: qr aa rd; QUERY: 1, ANSWER: 4, AUTHORITY: 0, ADDITIONAL: 1
+;; WARNING: recursion requested but not available
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 1232
+;; QUESTION SECTION:
+;org.				IN	DNSKEY
+
+;; ANSWER SECTION:
+org.			3600	IN	DNSKEY	256 3 8 AwEAAfCN1yguCELJYujNmis5cjZFEW4UcxwSitTh7m1RYMEHTjhSCCze MZ+UrpNIxLDLwAtWCcAQPoLuQdbhbMBo17pkK2UF26k+WKLN4Ieyw8Ss AFScQkf+K7wCYJ4fRJgpsvZgRYBwzpsfQjm26Jd8B7olV02AnvxUHuPo 1QeGz0Dd
+org.			3600	IN	DNSKEY	256 3 8 AwEAAdDC/yWsWN6hNe3zy8geeYzTB4JvcvpSWr1H0+DyLcdxnR5a/tCN e1cIsi7U0ns9dt9ZN9neCGX/r5NOzcGmCfhywmaSqxfRhOur1XLEw2fT 31bAadkqTTGkM2cCI7nE1bQIATK/sDSfamKM5IQTHErgotU15ltZmcdt lJF4SIgD
+org.			3600	IN	DNSKEY	257 3 8 AwEAAexZJ/1wfyNCxNPrTZizaG7UlibGhP+AyogR6bqjptKweEgE4gD8 GxRQJkt+Fn5pCoNqzmm1ZnEoKqvm93uOYtbKkYQDGH+W69J66MSKpgIy S+mT/4iaXn+lpb5o99l/sf7lHMa975O/fqN6aPUll4hUbN2T1LHv6HzQ uQCtNRJA8jHGwX5q0NMmh2Z+yaG6B9cISerje9l5L+ID2ydJ6zXquYte oIUvX2xzqnXCdHPSvD+oL6R/weW+tztdFS1hok/1z3tn5NzmcaOLll9n XniCozEpLFEGPswyvtphWgCYhI8bBTqhUsIwfIwLSBQTEg2oCX7sS5Cb Xg44OqwhIW8=
+org.			3600	IN	RRSIG	DNSKEY 8 1 3600 20260310152741 20260217142741 26974 org. 6pMcREfx3s46nHADt14K7YHxzMlz8R2fnwnusjfPWcXb3KnhfmOk/Fdz tfc8XsVYFyZutAevSdOKWvBUz/pA9BWwmL+AT2q1B76ZMp4hRvzmnKsq MIyYWG+XfFDDOZ5ejM8uBDfduKWWWj59X69ga/YXTZs1QPlXJdYuSq8D J2yiOz/qrVVMHxF/H/OHqD6CRGAehr6QLaaKYFzbdBGXUTMqNvc9EJZB QeId2moGdR0D89iw06mqi51Awodt8Rpx8TUFfSIDVxP/xhyCRZheTjJQ y7mtvSCCbJK7RYHjGqiuEbzOqxfr8SwTMlmmnMizKzRIuigrKfYkS76v OsAN4A==
+
+;; Query time: 47 msec
+;; SERVER: 2001:500:b::1:53(2001:500:b::1)
+;; WHEN: Wed Feb 18 15:38:09 EST 2026
+;; MSG SIZE  rcvd: 895
+

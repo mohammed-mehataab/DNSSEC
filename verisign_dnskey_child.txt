@@ -1,0 +1,24 @@
+
+; <<>> DiG 9.10.6 <<>> +dnssec verisigninc.com DNSKEY @av1.nstld.com
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 2802
+;; flags: qr aa rd; QUERY: 1, ANSWER: 4, AUTHORITY: 0, ADDITIONAL: 1
+;; WARNING: recursion requested but not available
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 4096
+;; QUESTION SECTION:
+;verisigninc.com.		IN	DNSKEY
+
+;; ANSWER SECTION:
+verisigninc.com.	3600	IN	DNSKEY	256 3 8 AwEAAcRAYU+BPhhIJb2KtVwrc+K6/qCvsaimuH1cFTB2YB53oe6cc61j 6Y6M4Rb6DAMd3RID1QM8fDddC7daWFZLsSymXsvUNPxChLs2fJBmpGPL wmNFrNGIuMs0pF6Rxd49U7bli9UyEUM/Mh6F+3Uerub/tM1gfqPC4rqX 5/7COuPR
+verisigninc.com.	3600	IN	DNSKEY	256 3 8 AwEAAbKE8dWdCDnF5mrTWk0g9gGArSGBlQQveqprXH5BI/gcykgDxRoV 3WcBjszYixqX7L3e3zZ8aqVzdyorfegx67FX3PkpKNXG9ghK1K5fTjoJ bKQn85i+8pX96AlgGryi7D2QVWC089oaxCeQj5CDbSH15p5NNJGLEjeD 0lSgH4BT
+verisigninc.com.	3600	IN	DNSKEY	257 3 8 AQPLlfqzd99gPy3T8xVnbkuhXYo9jPoafadiW9bjC3KrSqEWSOv3ojpg iSeKjQdTTyxC06Svr+7IVaWipKlU/6Q+L/zSS1re7I7uHyo9LTdQxAr+ Im3f8qQKqEgwJq7wPZQuR+uqUXGAqrBpB1swYUb7BwEdssydI7Rw4UKL TSoRxyX9XUMX+LkFUO9j6eQOrpWlZY7659oflMKJounEaUXvg0YPfjIw pquTcS6wlNfZHxJZZprM2Y5RAwgMwiv+922eANb3GAp2kIPIwufyM6qf Dh7Yhu0Yh3I6lp29N8UApgJHPFI7+ZLGhcTNmFvbhW/PjOQvSYl4J/qa O9tKGkkR
+verisigninc.com.	3600	IN	RRSIG	DNSKEY 8 2 3600 20260319232008 20260217232008 64326 verisigninc.com. R9+EI3J64CgdkTtOvGaKWXbfp3bgPcI99Td2Wpp8qLOQoJQrzrgy/ax2 gXUkHcBQ+pUz68MDVik/HfLOlQ5uJ4uVeCxrvyNdo7mSEIf5Q0Hl3QwN phCiNzI3kTqmnpAnniAJ7ZoIZz0cbyw9HBPbEA9CE2VlAcae71pyl6o1 w/Z3eg5EshODB+ZYwUQ5HqG4PtZq5sXKvMONP/swFBOYNoFHYDykAtc+ GyKo3f4M+PLxd+S2Pvpygnw6IyRI2ZMl5DCZLGVhkwRz4k6WvtJZ6kbD jAeDbVCoXKIiBKf68at0FD7EkeScZpspQcKXX6mYlyAmAWwwRjoITxdA 7on09g==
+
+;; Query time: 22 msec
+;; SERVER: 2001:500:124::30:53(2001:500:124::30)
+;; WHEN: Wed Feb 18 15:37:46 EST 2026
+;; MSG SIZE  rcvd: 917
+

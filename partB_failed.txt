@@ -1,0 +1,8 @@
+QUESTION SECTION: www.dnssec-failed.org. IN A
+
+ANSWER SECTION:
+DNSSec verification failed
+
+Query time: 430 msec
+WHEN: Wed Feb 18 15:36:49 2026
+MSG SIZE rcvd: 413

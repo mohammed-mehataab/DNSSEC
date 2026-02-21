@@ -1,0 +1,31 @@
+Part B DNSSEC Implementation Details
+
+I implemented DNSSEC validation in mydig_dnssec.py using iterative resolution (starting from root servers).
+
+Main approach:
+1) Trust anchor setup
+   - Fetches the IANA root trust anchor XML.
+   - If the XML cannot be fetched, uses a built-in fallback DS for the current root KSK.
+   - Parses DS records from the trust anchor file.
+   - Queries root DNSKEY and checks that at least one key matches the trust anchor DS.
+
+2) Chain of trust validation
+   - For each delegation, reads NS + DS from parent zone.
+   - Validates DS RRset signature with current zone DNSKEY.
+   - Fetches child DNSKEY RRset from child nameservers.
+   - Validates child DNSKEY self-signature.
+   - Confirms parent DS matches at least one child DNSKEY.
+
+3) Final answer validation
+   - Validates RRSIG for CNAME or A answer RRsets before accepting them.
+   - Handles CNAME chains by restarting resolution for the target name.
+
+4) Result classification
+   - Returns "DNSSEC_NOT_SUPPORTED" when DS/RRSIG data is missing in the chain.
+   - Returns "DNSSEC_VERIFICATION_FAILED" when signatures or DS matching fail.
+   - Returns "OK" when a validated A answer is obtained.
+
+Included output files show these cases:
+- Successful validation: verisigninc.com
+- DNSSEC not supported: stackoverflow.com
+- DNSSEC verification failed: www.dnssec-failed.org

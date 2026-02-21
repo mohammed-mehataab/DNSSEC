@@ -1,0 +1,23 @@
+
+; <<>> DiG 9.10.6 <<>> +dnssec dnssec-failed.org DS @c0.org.afilias-nst.info
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 38071
+;; flags: qr aa rd; QUERY: 1, ANSWER: 3, AUTHORITY: 0, ADDITIONAL: 1
+;; WARNING: recursion requested but not available
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 1232
+;; QUESTION SECTION:
+;dnssec-failed.org.		IN	DS
+
+;; ANSWER SECTION:
+dnssec-failed.org.	3600	IN	DS	106 5 2 AE3424C9B171AF3B202203767E5703426130D76EF6847175F2EED355 F86EF1CE
+dnssec-failed.org.	3600	IN	DS	106 5 1 4F219DCE274F820EA81EA1150638DABE21EB27FC
+dnssec-failed.org.	3600	IN	RRSIG	DS 8 2 3600 20260310152741 20260217142741 64164 org. EyElDYy8n13Oc0Gv6ikH0XY9RlPI0QxzO9spvyd6L+2hALmN/nP0Tz5Q DJoRbHdzstyxGhOQVvrZD8mxvyr+MWb+OMTmKdY2+w9b2B9n++udjPzT C7kGt07UO4zAcmP1kSEafB4DL4RLnK6O8da15GObKjya6vmz/Jji/mxq QX8=
+
+;; Query time: 41 msec
+;; SERVER: 2001:500:b::1:53(2001:500:b::1)
+;; WHEN: Wed Feb 18 15:38:09 EST 2026
+;; MSG SIZE  rcvd: 293
+
